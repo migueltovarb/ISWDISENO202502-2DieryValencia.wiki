@@ -1,0 +1,1 @@
+![Diagrama de contexto](https://github.com/migueltovarb/ISWDISENO202502-2DieryValencia/blob/main/parqueadero/Diagramas/Diagrama%20de%20contexto%20.png)
