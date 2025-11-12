@@ -1,0 +1,5 @@
+El Sistema de Gestión de Reservas de Parqueaderos tiene como objetivo optimizar la administración y uso de los cupos de estacionamiento mediante una plataforma web moderna y automatizada. A través de este sistema, los usuarios pueden consultar la disponibilidad en tiempo real, realizar reservas de manera anticipada, efectuar pagos en línea mediante tarjeta o billetera digital, y recibir un código QR que les permite ingresar de forma ágil y segura al parqueadero.
+
+Desde el punto de vista operativo, el sistema también facilita la gestión interna, generando reportes automáticos de ocupación y facturación, lo que permite un control más eficiente de los recursos y de los ingresos del negocio.
+
+La solución está desarrollada con una arquitectura basada en Java y Spring Boot para el backend, utilizando MongoDB como base de datos NoSQL, lo que garantiza escalabilidad, rendimiento y flexibilidad para futuras ampliaciones del sistema.
