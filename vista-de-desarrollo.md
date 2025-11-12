@@ -1,0 +1,1 @@
+![vista de desarrollo](https://github.com/migueltovarb/ISWDISENO202502-2DieryValencia/blob/main/parqueadero/Diagramas/vista%20de%20desarrollo.jpg)
