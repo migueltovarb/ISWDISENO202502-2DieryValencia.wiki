@@ -1,6 +1,6 @@
 # DISEÑO
 
-## Historias de usuario
+ Historias de usuario
 ## Escenarios de calidad
 ## USM (User Story Mapping)
 
